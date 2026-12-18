@@ -1,0 +1,31 @@
+package com.example.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+// Midnight Navy Companion Theme (Home Screen - matches Screenshot 1)
+val MidnightDeep = Color(0xFF0B1426)
+val MidnightMid = Color(0xFF0E182D)
+val MidnightSurface = Color(0xFF14223E)
+val MidnightCardGlass = Color(0xCC1B2B4B)
+val MidnightCardBorder = Color(0x3D8AB8FF)
+val MidnightGlowBlue = Color(0xFF4CA5FF)
+val MidnightGlowCyan = Color(0xFF63D0FF)
+
+// Soft Icy-Blue Neumorphic Theme (Setup, Yaadein, Scan, Chat - matches Screenshots 2, 3, 4, 5, 6)
+val IceBackground = Color(0xFFE6EFFC)
+val IceBackgroundBottom = Color(0xFFDCE8FA)
+val IceCardSurface = Color(0xFFF3F7FE)
+val IceCardHighlight = Color(0xFFFFFFFF)
+val IceCardShadow = Color(0xFFBBD0EE)
+val IceInkPrimary = Color(0xFF172544)
+val IceInkSecondary = Color(0xFF566B8E)
+val IceBlueAccent = Color(0xFF4A9AF5)
+val IceBlueDeep = Color(0xFF2B7CE4)
+val IceChipBlueBg = Color(0xFFDCEBFF)
+val IceChipBlueText = Color(0xFF297AE0)
+val MintBadgeBg = Color(0xFFD9F3E7)
+val MintBadgeCheck = Color(0xFF148A5A)
+val WarmPendingBg = Color(0xFFFAEBD2)
+val WarmPendingText = Color(0xFFB8741E)
+val CoralAlert = Color(0xFFE85D75)
+val LovePink = Color(0xFFFF6E9D)

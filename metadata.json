@@ -1,0 +1,6 @@
+{
+  "name": "Maya",
+  "description": "A Hinglish voice AI companion and phone automation agent with touch scripts, screen scan, memories, and smart message replies.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

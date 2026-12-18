@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Maya</string>
+    <string name="accessibility_service_label">Maya Touch &amp; Agent Control</string>
+    <string name="accessibility_service_description">Allows Maya to open apps, tap requested buttons (like Skip Ad), scroll feeds, and run your saved touch scripts when you ask her.</string>
+    <string name="notification_listener_label">Maya Message Assistant</string>
+    <string name="tab_home">Home</string>
+    <string name="tab_scan">Scan</string>
+    <string name="tab_yaadein">Yaadein</string>
+    <string name="tab_chat">Chat</string>
+    <string name="voice_orb_desc">Maya se baat karne ke liye bolo</string>
+    <string name="home_input_placeholder">Maya se kuch bhi poochho...</string>
+</resources>
